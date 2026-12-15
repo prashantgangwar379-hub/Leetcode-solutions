@@ -1,24 +1,26 @@
 {
-  "totalSolved": 2,
+  "totalSolved": 3,
   "currentStreak": 2,
   "maxStreak": 2,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 1,
+    "easy": 2,
     "medium": 0,
     "hard": 1,
     "basic": 0
   },
   "syncedProblems": {
     "LeetCode_Trapping_Rain_Water": true,
-    "LeetCode_Minimum_Operations_to_Make_Array_Sum_Divisible_by_K": true
+    "LeetCode_Minimum_Operations_to_Make_Array_Sum_Divisible_by_K": true,
+    "LeetCode_Find_the_Degree_of_Each_Vertex": true
   },
   "activityHistory": {
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 2
   },
   "todayProblems": [
-    "Minimum Operations to Make Array Sum Divisible by K"
+    "Minimum Operations to Make Array Sum Divisible by K",
+    "Find the Degree of Each Vertex"
   ]
 }
