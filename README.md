@@ -4,3 +4,4 @@
 | 2 | [Minimum Operations to Make Array Sum Divisible by K](./LeetCode/Easy/Minimum%20Operations%20to%20Make%20Array%20Sum%20Divisible%20by%20K) | [LeetCode](https://leetcode.com/problems/minimum-operations-to-make-array-sum-divisible-by-k/) | Easy | 16 Dec 2026 | 12:46 am |
 | 3 | [Find the Degree of Each Vertex](./LeetCode/Easy/Find%20the%20Degree%20of%20Each%20Vertex) | [LeetCode](https://leetcode.com/problems/find-the-degree-of-each-vertex/) | Easy | 16 Dec 2026 | 01:13 am |
 | 4 | [Build Array from Permutation](./LeetCode/Easy/Build%20Array%20from%20Permutation) | [LeetCode](https://leetcode.com/problems/build-array-from-permutation/) | Easy | 16 Dec 2026 | 04:50 pm |
+| 5 | [Restore Finishing Order](./LeetCode/Easy/Restore%20Finishing%20Order) | [LeetCode](https://leetcode.com/problems/restore-finishing-order/) | Easy | 16 Dec 2026 | 05:08 pm |
