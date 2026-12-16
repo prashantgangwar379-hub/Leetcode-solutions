@@ -5,3 +5,4 @@
 | 3 | [Find the Degree of Each Vertex](./LeetCode/Easy/Find%20the%20Degree%20of%20Each%20Vertex) | [LeetCode](https://leetcode.com/problems/find-the-degree-of-each-vertex/) | Easy | 16 Dec 2026 | 01:13 am |
 | 4 | [Build Array from Permutation](./LeetCode/Easy/Build%20Array%20from%20Permutation) | [LeetCode](https://leetcode.com/problems/build-array-from-permutation/) | Easy | 16 Dec 2026 | 04:50 pm |
 | 5 | [Restore Finishing Order](./LeetCode/Easy/Restore%20Finishing%20Order) | [LeetCode](https://leetcode.com/problems/restore-finishing-order/) | Easy | 16 Dec 2026 | 05:08 pm |
+| 6 | [Concatenate Array With Reverse](./LeetCode/Easy/Concatenate%20Array%20With%20Reverse) | [LeetCode](https://leetcode.com/problems/concatenate-array-with-reverse/) | Easy | 16 Dec 2026 | 06:40 pm |
