@@ -6,3 +6,4 @@
 | 4 | [Build Array from Permutation](./LeetCode/Easy/Build%20Array%20from%20Permutation) | [LeetCode](https://leetcode.com/problems/build-array-from-permutation/) | Easy | 16 Dec 2026 | 04:50 pm |
 | 5 | [Restore Finishing Order](./LeetCode/Easy/Restore%20Finishing%20Order) | [LeetCode](https://leetcode.com/problems/restore-finishing-order/) | Easy | 16 Dec 2026 | 05:08 pm |
 | 6 | [Concatenate Array With Reverse](./LeetCode/Easy/Concatenate%20Array%20With%20Reverse) | [LeetCode](https://leetcode.com/problems/concatenate-array-with-reverse/) | Easy | 16 Dec 2026 | 06:40 pm |
+| 7 | [Find Minimum Operations to Make All Elements Divisible by Three](./LeetCode/Easy/Find%20Minimum%20Operations%20to%20Make%20All%20Elements%20Divisible%20by%20Three) | [LeetCode](https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy | 16 Dec 2026 | 06:50 pm |
