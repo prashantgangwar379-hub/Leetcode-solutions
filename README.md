@@ -8,3 +8,4 @@
 | 6 | [Concatenate Array With Reverse](./LeetCode/Easy/Concatenate%20Array%20With%20Reverse) | [LeetCode](https://leetcode.com/problems/concatenate-array-with-reverse/) | Easy | 16 Dec 2026 | 06:40 pm |
 | 7 | [Find Minimum Operations to Make All Elements Divisible by Three](./LeetCode/Easy/Find%20Minimum%20Operations%20to%20Make%20All%20Elements%20Divisible%20by%20Three) | [LeetCode](https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy | 16 Dec 2026 | 06:50 pm |
 | 8 | [Two Sum](./LeetCode/Easy/Two%20Sum) | [LeetCode](https://leetcode.com/problems/two-sum/) | Easy | 17 Dec 2026 | 11:44 pm |
+| 9 | [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) | [LeetCode](https://leetcode.com/problems/container-with-most-water/) | Medium | 18 Dec 2026 | 04:20 pm |
