@@ -1,12 +1,12 @@
 {
-  "totalSolved": 10,
+  "totalSolved": 11,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 7,
-    "medium": 2,
+    "medium": 3,
     "hard": 1,
     "basic": 0
   },
@@ -20,16 +20,18 @@
     "LeetCode_Find_Minimum_Operations_to_Make_All_Elements_Divisible_by_Three": true,
     "LeetCode_Two_Sum": true,
     "LeetCode_Container_With_Most_Water": true,
-    "LeetCode_3Sum": true
+    "LeetCode_3Sum": true,
+    "LeetCode_3Sum_Closest": true
   },
   "activityHistory": {
     "2026-12-15": 1,
     "2026-12-16": 6,
     "2026-12-17": 1,
     "2026-12-18": 1,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "todayProblems": [
-    "3Sum"
+    "3Sum",
+    "3Sum Closest"
   ]
 }
